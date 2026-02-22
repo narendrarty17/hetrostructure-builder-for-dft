@@ -1,0 +1,11 @@
+layer_A: graphene.cif
+layer_B: bn.cif
+
+max_mismatch: 0.01      # 1 %
+max_area: 150
+max_angle_diff: 1.0
+
+interlayer_distance: 3.3   # Å
+vacuum: 20.0               # Å
+
+twist_angle: 0.0           # degrees
